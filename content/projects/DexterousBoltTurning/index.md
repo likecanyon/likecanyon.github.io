@@ -28,3 +28,17 @@ Built a bolt-turning task for an anthropomorphic dexterous hand, investigated a 
 ## Technologies
 
 Reinforcement learning, dexterous manipulation, reward design, Sim-to-Real, Python, and ROS/ROS2.
+
+## Demonstrations
+
+### Simulated dexterous bolt turning
+
+{{< video src="bolt-turning-simulation.mp4" controls="true" >}}
+
+An anthropomorphic dexterous hand performing the bolt-turning task in simulation.
+
+### LEAP Hand on real hardware
+
+![LEAP Hand turning the bolt on the real experimental setup](leap-hand-bolt-turning.gif)
+
+The baseline LEAP Hand policy operating on real hardware.

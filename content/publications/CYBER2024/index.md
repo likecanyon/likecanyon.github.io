@@ -1,88 +1,49 @@
 ---
-title: "An example preprint / working paper"
+# Metadata verified against the supplied published paper.
+title: Innovative Design and Validation of an Ultrasound Examination Robot's End Effector with Passive Force Limitation Mechanism
 authors:
 - me
-date: "2019-04-07T00:00:00Z"
-
-# Schedule page publish date (NOT publication's date).
-publishDate: "2017-01-01T00:00:00Z"
-
-# Publication type.
-# Accepts a single type but formatted as a YAML list (for Hugo requirements).
-# Enter a publication type from the CSL standard.
-publication_types: ["article"]
-
-# Publication metadata — structured fields used by citation styles and BibTeX export.
-# Preprints typically have no formal venue; omit `publication` until the work is accepted.
-
-peer_reviewed: false
-open_access: true
-license: CC-BY-4.0
-
-funding:
-  - funder: "Wellcome Trust"
-    grant: "WT-219123/Z/19/Z"
-
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
-
-# Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
-
-tags:
-- Large Language Models
-
+- Yang Luo
+- Yunxiang Jiang
+- Xingang Zhao
+- Yiwen Zhao
+- Ning Li
+date: '2024-07-16'
+publishDate: '2026-12-11'
+publication_date: '2024-07-16'
+publication_date_precision: day
+show_date: false
+show_date_updated: false
+publication_types:
+- paper-conference
+publication:
+  name: 2024 IEEE 14th International Conference on CYBER Technology in Automation, Control, and Intelligent Systems (CYBER)
+  short_name: IEEE CYBER
+  pages: 320–324
+peer_reviewed: true
+summary: A passive force-limiting ultrasound end effector uses a spring-ball mechanism to constrain probe contact forces without relying on electronic sensing. Mechanical modeling, finite-element analysis, and physical tests evaluate its triggering behavior, with measured maximum force differing from theoretical predictions by 0.5 N.
 featured: true
-
 hugoblox:
   ids:
-    arxiv: 1512.04133v1
-
+    doi: 10.1109/CYBER63482.2024.10748827
 links:
-- type: preprint
-  provider: arxiv
-  id: 1512.04133v1
-- type: code
-  url: https://github.com/HugoBlox/kit
-- type: slides
-  url: https://www.slideshare.net/
-- type: dataset
-  url: "#"
-- type: poster
-  url: "#"
-- type: source
-  url: "#"
-- type: video
-  url: https://youtube.com
-- type: custom
-  label: Custom Link
-  url: http://example.org
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
+- type: site
+  url: https://doi.org/10.1109/CYBER63482.2024.10748827
 image:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/s9CC2SKySJM)'
-  focal_point: ""
+  caption: ''
   preview_only: false
-
-# Associated Projects (optional).
-#   Associate this publication with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `internal-project` references `content/projects/internal-project/index.md`.
-#   Otherwise, set `projects: []`.
 projects:
-- internal-project
-
-# Slides (optional).
-#   Associate this publication with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides: "example"` references `content/slides/example/index.md`.
-#   Otherwise, set `slides: ""`.
-slides: ""
+- UltrasoundEndEffector
+event_start: '2024-07-16'
+event_end: '2024-07-19'
 ---
 
-This work is driven by the results in my [previous paper](/publications/conference-paper/) on LLMs.
+A passive force-limiting ultrasound end effector uses a spring-ball mechanism to constrain probe contact forces without relying on electronic sensing. Mechanical modeling, finite-element analysis, and physical tests evaluate its triggering behavior, with measured maximum force differing from theoretical predictions by 0.5 N.
 
-> [!NOTE]
-> Create your slides in Markdown - click the *Slides* button to check out the example.
+**Publication:** 2024 IEEE 14th International Conference on CYBER Technology in Automation, Control, and Intelligent Systems (CYBER), 2024.
 
-Add the publication's **full text** or **supplementary notes** here. You can use rich formatting such as including [code, math, and images](https://docs.hugoblox.com/content/writing-markdown-latex/).
+**Pages:** 320–324.
+
+**Conference:** 2024-07-16–2024-07-19, Copenhagen, Denmark.
+
+[Publisher page and DOI](https://doi.org/10.1109/CYBER63482.2024.10748827) · [Download BibTeX](cite.bib)

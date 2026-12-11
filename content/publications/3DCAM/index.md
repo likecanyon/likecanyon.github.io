@@ -1,104 +1,66 @@
 ---
-title: "3DCAM"
+# Metadata verified against the supplied published paper.
+title: '3D-CAM: a novel context-aware feature extraction framework for neurological disease classification'
 authors:
+- Yuhan Ying
+- Xin Huang
+- Guoli Song
+- Yiwen Zhao
+- XinGang Zhao
+- Lin Shi
 - me
-- Yingli Li
-- Yang Luo
-- Yunxiang Jiang
-author_notes:
-- "Equal contribution"
-- "Equal contribution"
-date: "2026-09-01T00:00:00Z"
-
-# Schedule page publish date (NOT publication's date).
-publishDate: "2026-01-01T00:00:00Z"
-
-# Publication type.
-# Accepts a single type but formatted as a YAML list (for Hugo requirements).
-# Enter a publication type from the CSL standard.
-publication_types: ["article-journal"]
-
-# Publication metadata — structured fields used by citation styles and BibTeX export.
+- Andi Li
+- Tian Gao
+- Hua Lu
+- Guoguang Fan
+date: '2024-02-29'
+publishDate: '2026-12-11'
+publication_date: '2024-02-29'
+publication_date_precision: day
+show_date: false
+show_date_updated: false
+publication_types:
+- article-journal
 publication:
-  name: "IEEE Sensors Journal"
-  volume: 1
-  issue: 1
-
+  name: Frontiers in Neuroscience
+  short_name: Frontiers in Neuroscience
+  volume: '18'
+  pages: '1364338'
 peer_reviewed: true
-# open_access: true
-# license: CC-BY-4.0
-
-# Awards, honors, and recognitions. Surfaced as badges on the page and in listings.
-# Note: a Test of Time award years after publication uses an explicit `date` that differs from the page date.
-# awards:
-#   - name: "Test of Time Award"
-#     level: winner
-#     date: "2026"
-#     note: "Awarded for sustained impact 10 years after publication."
-#   - name: "Editor's Choice"
-#     level: featured
-
-funding:
-  - funder: "National Science Foundation"
-    grant: "NSF-1234567"
-
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
-
-# Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
-
-tags:
-- Source Themes
+summary: 3D-CAM combines context-aware feature aggregation across adjacent slices with location filtering to classify Parkinson's disease and multiple system atrophy from medical images. The framework achieved 85.71% classification accuracy in the reported evaluation.
 featured: false
-
 hugoblox:
   ids:
-    arxiv: 1512.04133v1
-
+    doi: 10.3389/fnins.2024.1364338
 links:
-  - type: pdf
-    url: http://arxiv.org/pdf/1512.04133v1
-  - type: code
-    url: https://github.com/HugoBlox/kit
-  - type: dataset
-    url: ""
-  - type: poster
-    url: ""
-  - type: project
-    url: ""
-  - type: slides
-    url: https://www.slideshare.net/
-  - type: source
-    url: ""
-  - type: video
-    url: ""
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
+- type: site
+  url: https://doi.org/10.3389/fnins.2024.1364338
 image:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/jdD8gXaTZsc)'
-  focal_point: ""
+  caption: ''
   preview_only: false
-
-# Associated Projects (optional).
-#   Associate this publication with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `internal-project` references `content/projects/internal-project/index.md`.
-#   Otherwise, set `projects: []`.
 projects: []
-
-# Slides (optional).
-#   Associate this publication with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides: "example"` references `content/slides/example/index.md`.
-#   Otherwise, set `slides: ""`.
-slides: ""
+author_notes:
+- Equal contribution
+- Equal contribution
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
 ---
 
-> [!NOTE]
-> Click the *Cite* button above to demo the feature to enable visitors to import publication metadata into their reference management software.
+3D-CAM combines context-aware feature aggregation across adjacent slices with location filtering to classify Parkinson's disease and multiple system atrophy from medical images. The framework achieved 85.71% classification accuracy in the reported evaluation.
 
-> [!NOTE]
-> Create your slides in Markdown - click the *Slides* button to check out the example.
+**Publication:** Frontiers in Neuroscience, 2024.
 
-Add the publication's **full text** or **supplementary notes** here. You can use rich formatting such as including [code, math, and images](https://docs.hugoblox.com/content/writing-markdown-latex/).
+**Volume:** 18.
+
+**Article number:** 1364338.
+
+[Publisher page and DOI](https://doi.org/10.3389/fnins.2024.1364338) · [Download BibTeX](cite.bib)
+
+Yuhan Ying and Xin Huang share first authorship. Ziqi Gao is a coauthor.

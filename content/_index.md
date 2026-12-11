@@ -45,24 +45,26 @@ sections:
   - block: collection
     id: papers
     content:
-      title: Featured Publications
+      title: First-author publications
       filters:
         folders:
           - publications
         featured_only: true
     design:
       view: article-grid
+      show_date: false
       columns: 1
   - block: collection
     content:
-      title: Publications
+      title: Co-authored publications
       text: ''
       filters:
         folders:
           - publications
-        exclude_featured: false
+        exclude_featured: true
     design:
       view: article-grid
+      show_date: false
       columns: 2
   # - block: collection
   #   id: talks

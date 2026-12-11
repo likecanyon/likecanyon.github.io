@@ -25,6 +25,9 @@ main:
   - name: Projects
     url: projects/
     weight: 20
+  - name: Patents
+    url: patents/
+    weight: 21
   # - name: Courses
   #   url: courses/
   #   weight: 40

@@ -1,110 +1,51 @@
 ---
-title: 'An example conference paper'
-
-# Authors
-# If you created a profile for a user (e.g. the default `me` user), write the username (folder name) here
-# and it will be replaced with their full name and linked to their profile.
+# Metadata verified against the supplied published paper.
+title: The Accuracy Analysis of Tool Center Point Calibration via Condition Number and Minimum Eigenvalue
 authors:
-  - me
-  - Robert Ford
-
-# Author notes (optional)
-author_notes:
-  - 'Equal contribution'
-  - 'Equal contribution'
-
-date: '2017-07-01T00:00:00Z'
-
-# Schedule page publish date (NOT publication's date).
-publishDate: '2017-01-01T00:00:00Z'
-
-# Publication type.
-# Accepts a single type but formatted as a YAML list (for Hugo requirements).
-# Enter a publication type from the CSL standard.
-publication_types: ['paper-conference']
-
-# Publication metadata — structured fields used by citation styles and BibTeX export.
+- me
+- Yingli Li
+- Yang Luo
+- Yunxiang Jiang
+- Bi Zhang
+- Xingang Zhao
+- Lingkai Chen
+- Yiwen Zhao
+date: '2023-07-17'
+publishDate: '2026-12-11'
+publication_date: '2023-07-17'
+publication_date_precision: day
+show_date: false
+show_date_updated: false
+publication_types:
+- paper-conference
 publication:
-  name: "Proceedings of the HugoBlox Kit Conference"
-  short_name: "ICW"
-
+  name: 2023 IEEE International Conference on Real-time Computing and Robotics (RCAR)
+  short_name: IEEE RCAR
+  pages: 340–344
 peer_reviewed: true
-# open_access: true
-# license: CC-BY-4.0
-
-# Awards, honors, and recognitions. Surfaced as badges on the page and in listings.
-# awards:
-#   - name: "Best Paper Award"
-#     level: winner
-#     note: "Top 5 of 8000 submissions"
-#   - name: "Oral Presentation"
-#     level: selected
-
-# Funders and grants. Required by many funders for compliance reporting.
-funding:
-  - funder: "National Science Foundation"
-    grant: "NSF-2401234"
-  - funder: "European Research Council"
-    grant: "ERC-StG-101234"
-
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
-
-# Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
-
-tags:
-  - Large Language Models
-
-# Display this page in the Featured widget?
+summary: This paper analyzes how the condition number and minimum eigenvalue of a regression matrix affect TCP calibration accuracy. Theoretical analysis and simulations show that larger condition numbers and smaller minimum eigenvalues amplify measurement errors, providing criteria for selecting calibration postures.
 featured: true
-
-# Standard identifiers for auto-linking
 hugoblox:
   ids:
-    doi: 10.5555/123456
-
-# Custom links
+    doi: 10.1109/RCAR58764.2023.10249551
 links:
-  - type: pdf
-    url: ""
-  - type: code
-    url: https://github.com/HugoBlox/kit
-  - type: dataset
-    url: https://github.com/HugoBlox/kit
-  - type: slides
-    url: https://www.slideshare.net/
-  - type: source
-    url: https://github.com/HugoBlox/kit
-  - type: video
-    url: https://youtube.com
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
+- type: site
+  url: https://doi.org/10.1109/RCAR58764.2023.10249551
 image:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/pLCdAaMFLTE)'
-  focal_point: ''
+  caption: ''
   preview_only: false
-
-# Associated Projects (optional).
-#   Associate this publication with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `internal-project` references `content/projects/internal-project/index.md`.
-#   Otherwise, set `projects: []`.
 projects:
-  - example
-
-# Slides (optional).
-#   Associate this publication with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides: "example"` references `content/slides/example/index.md`.
-#   Otherwise, set `slides: ""`.
-slides: ""
+- TCPCalibration
+event_start: '2023-07-17'
+event_end: '2023-07-20'
 ---
 
-> [!NOTE]
-> Click the _Cite_ button above to demo the feature to enable visitors to import publication metadata into their reference management software.
+This paper analyzes how the condition number and minimum eigenvalue of a regression matrix affect TCP calibration accuracy. Theoretical analysis and simulations show that larger condition numbers and smaller minimum eigenvalues amplify measurement errors, providing criteria for selecting calibration postures.
 
-> [!NOTE]
-> Create your slides in Markdown - click the _Slides_ button to check out the example.
+**Publication:** 2023 IEEE International Conference on Real-time Computing and Robotics (RCAR), 2023.
 
-Add the publication's **full text** or **supplementary notes** here. You can use rich formatting such as including [code, math, and images](https://docs.hugoblox.com/content/writing-markdown-latex/).
+**Pages:** 340–344.
+
+**Conference:** 2023-07-17–2023-07-20, Datong, China.
+
+[Publisher page and DOI](https://doi.org/10.1109/RCAR58764.2023.10249551) · [Download BibTeX](cite.bib)
