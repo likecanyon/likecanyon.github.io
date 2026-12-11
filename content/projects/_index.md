@@ -9,6 +9,8 @@ sections:
     content:
       title: Projects
       count: 0
+      sort_by: Weight
+      sort_ascending: true
       text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
       filters:
         folders:

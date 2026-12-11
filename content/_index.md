@@ -65,7 +65,7 @@ sections:
     design:
       view: article-grid
       show_date: false
-      columns: 2
+      columns: 1
   # - block: collection
   #   id: talks
   #   content:

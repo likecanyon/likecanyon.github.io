@@ -1,6 +1,7 @@
 ---
 title: Cube In-hand Rotation by LEAP Hand
 date: 2025-03-16
+weight: -1 # Pin this project before the default-weight entries.
 links:
   - type: site
     url: https://github.com/pandas-dev/pandas
