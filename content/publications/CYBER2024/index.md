@@ -28,8 +28,11 @@ hugoblox:
     doi: 10.1109/CYBER63482.2024.10748827
 links:
 - type: site
+  contexts: [page]
   url: https://doi.org/10.1109/CYBER63482.2024.10748827
 image:
+  figure: Fig. 5 · Force limitation test
+  alt_text: A KUKA arm presses the ultrasound end effector against a force sensor. The force drops sharply when the mechanism triggers.
   caption: ''
   preview_only: false
 projects:

@@ -46,26 +46,23 @@ sections:
     id: papers
     content:
       title: First-author publications
+      count: 0
       filters:
         folders:
           - publications
         featured_only: true
     design:
-      view: article-grid
-      show_date: false
-      columns: 1
+      view: publication-card
   - block: collection
     content:
       title: Co-authored publications
-      text: ''
+      count: 0
       filters:
         folders:
           - publications
         exclude_featured: true
     design:
-      view: article-grid
-      show_date: false
-      columns: 1
+      view: publication-card
   # - block: collection
   #   id: talks
   #   content:

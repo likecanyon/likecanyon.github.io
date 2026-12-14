@@ -32,8 +32,11 @@ hugoblox:
     doi: 10.1109/JSEN.2023.3344725
 links:
 - type: site
+  contexts: [page]
   url: https://doi.org/10.1109/JSEN.2023.3344725
 image:
+  figure: Fig. 6 · Calibration setup
+  alt_text: Robot arm touching a calibration cone from several angles, alongside a diagram of the tool and flange coordinate frames.
   caption: ''
   preview_only: false
 projects:

@@ -23,6 +23,10 @@ removePathAccents: true
 
 cascade:
   - target:
+      path: /publication_types/**
+      kind: term
+    view: publication-card
+  - target:
       path: /slides/**
       kind: page
     outputs: [HTML, present]

@@ -30,8 +30,11 @@ hugoblox:
     doi: 10.1109/RCAR58764.2023.10249551
 links:
 - type: site
+  contexts: [page]
   url: https://doi.org/10.1109/RCAR58764.2023.10249551
 image:
+  figure: Fig. 3 · Calibration error
+  alt_text: The largest spikes in simulated tool center point error occur for postures with the highest matrix condition number.
   caption: ''
   preview_only: false
 projects:

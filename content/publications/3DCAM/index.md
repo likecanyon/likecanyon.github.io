@@ -34,8 +34,11 @@ hugoblox:
     doi: 10.3389/fnins.2024.1364338
 links:
 - type: site
+  contexts: [page]
   url: https://doi.org/10.3389/fnins.2024.1364338
 image:
+  figure: Fig. 2 · 3D-CAM architecture
+  alt_text: The 3D-CAM network combines features from adjacent image slices and filters slice predictions before voting on a class.
   caption: ''
   preview_only: false
 projects: []

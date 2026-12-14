@@ -30,8 +30,11 @@ hugoblox:
     doi: 10.1109/CYBER71431.2026.11695434
 links:
 - type: site
+  contexts: [page]
   url: https://doi.org/10.1109/CYBER71431.2026.11695434
 image:
+  figure: Fig. 2 · In-hand rotation tasks
+  alt_text: Simulated LEAP Hands rotate objects with implicit and explicit touch sensing in single-object and multi-object tasks.
   caption: ''
   preview_only: false
 projects:

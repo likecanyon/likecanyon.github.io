@@ -12,9 +12,7 @@ sections:
           - publications
         featured_only: true
     design:
-      view: citation
-      show_date: false
-      show_read_time: false
+      view: publication-card
   - block: collection
     content:
       title: Co-authored publications
@@ -24,7 +22,5 @@ sections:
           - publications
         exclude_featured: true
     design:
-      view: citation
-      show_date: false
-      show_read_time: false
+      view: publication-card
 ---
