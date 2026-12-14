@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071327">
+  <title>In-Hand Object Rotation with LEAP Hand · Ziqi Gao</title>
+  <meta name="description" content="I trained a LEAP Hand to rotate objects in its grasp using proximal policy optimization (PPO). I studied the effects of touch sensing and recurrent networks, then transferred the learned policy to a physical hand.">
+  <meta property="og:title" content="In-Hand Object Rotation with LEAP Hand · Ziqi Gao">
+  <meta property="og:image" content="https://gaozq.tech/projects/leaphandcuberotation/preview.png">
+  <link rel="icon" href="/media/icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="canonical" href="https://gaozq.tech/projects/leaphandcuberotation/">
+  <script defer src="/assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/media/icon.png" alt="" width="32" height="32">Ziqi Gao</a>
+      <button type="button" id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg></button>
+      <nav id="nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/#papers">Papers</a>
+        <a href="/education/">Education</a>
+        <a href="/experience/">Experience</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/patents/">Patents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page wrap">
+    <a class="back" href="/projects/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#back"></use></svg> All projects</a>
+    <article class="detail">
+      <h1>In-Hand Object Rotation with LEAP Hand</h1>
+      <p class="lead">I trained a LEAP Hand to rotate objects in its grasp using proximal policy optimization (PPO). I studied the effects of touch sensing and recurrent networks, then transferred the learned policy to a physical hand.</p>
+      <ul class="tags">
+        <li>Reinforcement Learning</li>
+        <li>Dexterous Manipulation</li>
+        <li>Sim-to-Real</li>
+        <li>LEAP Hand</li>
+        <li>ROS</li>
+      </ul>
+      <picture class="demo">
+        <source media="(prefers-reduced-motion: reduce)" srcset="/projects/leaphandcuberotation/preview.png">
+        <img src="/projects/leaphandcuberotation/featured.gif" width="520" height="298" alt="A simulated hand and a physical LEAP Hand rotate a cube.">
+      </picture>
+      <a class="media-link" href="/projects/leaphandcuberotation/featured.gif">Open animation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#open"></use></svg></a>
+      <h2 id="technical-work">Technical work</h2>
+      <ul>
+        <li>Modeled tactile sensors in simulation and compared touch observations with proprioception.</li>
+        <li>Tested feedforward and recurrent policies on single-object and multi-object rotation tasks.</li>
+        <li>Deployed a policy on a physical LEAP Hand using Python and ROS.</li>
+      </ul>
+      <h2 id="publication">Related publications</h2>
+      <ul>
+        <li><a href="/publications/cyber2026/">External vs. Implicit Touch Sensing and Actor Recurrence in PPO for In-Hand Rotation: A Systematic Ablation</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <small>© 2026 Ziqi Gao · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></small>
+    <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#top"></use></svg></a>
+  </footer>
+</body>
+</html>

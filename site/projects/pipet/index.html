@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071327">
+  <title>Robot Pipetting · Ziqi Gao</title>
+  <meta name="description" content="I designed a pipetting tool for a robotic arm. Vision guides the tool into position, and active compliance controls contact as the robot attaches and removes pipette tips.">
+  <meta property="og:title" content="Robot Pipetting · Ziqi Gao">
+  <meta property="og:image" content="https://gaozq.tech/projects/pipet/preview.png">
+  <link rel="icon" href="/media/icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="canonical" href="https://gaozq.tech/projects/pipet/">
+  <script defer src="/assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/media/icon.png" alt="" width="32" height="32">Ziqi Gao</a>
+      <button type="button" id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg></button>
+      <nav id="nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/#papers">Papers</a>
+        <a href="/education/">Education</a>
+        <a href="/experience/">Experience</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/patents/">Patents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page wrap">
+    <a class="back" href="/projects/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#back"></use></svg> All projects</a>
+    <article class="detail">
+      <h1>Robot Pipetting</h1>
+      <p class="lead">I designed a pipetting tool for a robotic arm. Vision guides the tool into position, and active compliance controls contact as the robot attaches and removes pipette tips.</p>
+      <ul class="tags">
+        <li>Robotic Manipulation</li>
+        <li>Computer Vision</li>
+        <li>Compliance Control</li>
+        <li>C++</li>
+        <li>ROS</li>
+      </ul>
+      <picture class="demo">
+        <source media="(prefers-reduced-motion: reduce)" srcset="/projects/pipet/preview.png">
+        <img src="/projects/pipet/featured.gif" width="870" height="498" alt="A robot arm handles a pipette at a laboratory workstation.">
+      </picture>
+      <a class="media-link" href="/projects/pipet/featured.gif">Open animation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#open"></use></svg></a>
+      <h2 id="technical-work">Technical work</h2>
+      <ul>
+        <li>Estimated target poses from camera images and transformed them into the robot coordinate frame.</li>
+        <li>Controlled a linear motor to aspirate and dispense liquid automatically.</li>
+        <li>Integrated tip handling and liquid transfer using C++ and ROS.</li>
+      </ul>
+      <h2 id="patent">Patent</h2>
+      <p><a href="https://patents.google.com/patent/CN114917975B/zh">Robot pipetting device and control method, CN114917975B</a></p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <small>© 2026 Ziqi Gao · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></small>
+    <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#top"></use></svg></a>
+  </footer>
+</body>
+</html>

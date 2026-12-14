@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071327">
+  <title>Robot TCP Calibration via Posture-Sequence Optimization · Ziqi Gao</title>
+  <meta name="description" content="Developed a posture-sequence particle swarm optimization method that jointly optimizes the condition number, minimum eigenvalue, and distance between successive postures. Experiments reduced the calibration error norm by 38.66% compared with random sampling.">
+  <meta property="og:title" content="Robot TCP Calibration via Posture-Sequence Optimization · Ziqi Gao">
+  <meta property="og:image" content="https://gaozq.tech/projects/tcp-calibration/preview.webp">
+  <link rel="icon" href="/media/icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="canonical" href="https://gaozq.tech/projects/tcp-calibration/">
+  <script defer src="/assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/media/icon.png" alt="" width="32" height="32">Ziqi Gao</a>
+      <button type="button" id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg></button>
+      <nav id="nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/#papers">Papers</a>
+        <a href="/education/">Education</a>
+        <a href="/experience/">Experience</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/patents/">Patents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page wrap">
+    <a class="back" href="/projects/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#back"></use></svg> All projects</a>
+    <article class="detail">
+      <h1>Robot TCP Calibration via Posture-Sequence Optimization</h1>
+      <p class="lead">Developed a posture-sequence particle swarm optimization method that jointly optimizes the condition number, minimum eigenvalue, and distance between successive postures. Experiments reduced the calibration error norm by 38.66% compared with random sampling.</p>
+      <ul class="tags">
+        <li>TCP Calibration</li>
+        <li>Robot Kinematics</li>
+        <li>Optimization</li>
+        <li>MATLAB</li>
+      </ul>
+      <a class="figure" data-zoom href="/projects/tcp-calibration/featured.png">
+        <img src="/projects/tcp-calibration/featured.png" width="326" height="333" alt="The robot arm and end tool in the TCP calibration experiment." decoding="async">
+        <span>View full figure <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#expand"></use></svg></span>
+      </a>
+      <h2 id="technical-work">Technical work</h2>
+      <ul>
+        <li>Formulated posture-sequence selection as a multi-objective optimization problem.</li>
+        <li>Used particle swarm optimization to balance the condition number, minimum eigenvalue, and posture-switching distance.</li>
+        <li>Evaluated the resulting robot TCP calibration experimentally against random posture sampling.</li>
+      </ul>
+      <h2 id="technologies">Technologies</h2>
+      <p>TCP calibration, multi-objective optimization, robot kinematics, particle swarm optimization, and MATLAB.</p>
+      <h2 id="publication">Related publications</h2>
+      <ul>
+        <li><a href="/publications/tcp/">Tool Center Point Calibration via Posture-Sequence Particle Swarm Optimization</a></li>
+        <li><a href="/publications/rcar2023/">The Accuracy Analysis of Tool Center Point Calibration via Condition Number and Minimum Eigenvalue</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <small>© 2026 Ziqi Gao · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></small>
+    <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#top"></use></svg></a>
+  </footer>
+</body>
+</html>

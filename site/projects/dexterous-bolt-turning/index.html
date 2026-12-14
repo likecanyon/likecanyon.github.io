@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071327">
+  <title>Dexterous Bolt-Turning Skill Learning · Ziqi Gao</title>
+  <meta name="description" content="Built a bolt-turning task for an anthropomorphic dexterous hand, investigated a thumb-target range curriculum, and deployed a baseline LEAP Hand policy on real hardware.">
+  <meta property="og:title" content="Dexterous Bolt-Turning Skill Learning · Ziqi Gao">
+  <meta property="og:image" content="https://gaozq.tech/projects/dexterous-bolt-turning/preview.webp">
+  <link rel="icon" href="/media/icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="canonical" href="https://gaozq.tech/projects/dexterous-bolt-turning/">
+  <script defer src="/assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/media/icon.png" alt="" width="32" height="32">Ziqi Gao</a>
+      <button type="button" id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg></button>
+      <nav id="nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/#papers">Papers</a>
+        <a href="/education/">Education</a>
+        <a href="/experience/">Experience</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/patents/">Patents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page wrap">
+    <a class="back" href="/projects/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#back"></use></svg> All projects</a>
+    <article class="detail">
+      <h1>Dexterous Bolt-Turning Skill Learning</h1>
+      <p class="lead">Built a bolt-turning task for an anthropomorphic dexterous hand, investigated a thumb-target range curriculum, and deployed a baseline LEAP Hand policy on real hardware.</p>
+      <ul class="tags">
+        <li>Reinforcement Learning</li>
+        <li>Dexterous Manipulation</li>
+        <li>Sim-to-Real</li>
+        <li>LEAP Hand</li>
+      </ul>
+      <a class="figure" data-zoom href="/projects/dexterous-bolt-turning/featured.png">
+        <img src="/projects/dexterous-bolt-turning/featured.png" width="897" height="918" alt="An anthropomorphic dexterous hand in the simulated bolt-turning task." decoding="async">
+        <span>View full figure <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#expand"></use></svg></span>
+      </a>
+      <h2 id="technical-work">Technical work</h2>
+      <ul>
+        <li>Built the simulated dexterous bolt-turning task and designed rewards for learning the manipulation skill.</li>
+        <li>Investigated a curriculum over the thumb-target range.</li>
+        <li>Deployed a baseline LEAP Hand policy on the real robot as part of the Sim-to-Real work.</li>
+      </ul>
+      <p><img alt="LEAP Hand baseline policy operating on the real bolt-turning setup" src="real-hardware.png" /></p>
+      <h2 id="technologies">Technologies</h2>
+      <p>Reinforcement learning, dexterous manipulation, reward design, Sim-to-Real, Python, and ROS/ROS2.</p>
+      <h2 id="demonstrations">Demonstrations</h2>
+      <h3 id="simulated-dexterous-bolt-turning">Simulated dexterous bolt turning</h3>
+      <video controls playsinline preload="metadata" src="bolt-turning-simulation.mp4" poster="featured.png">Simulated bolt turning</video>
+      <p>An anthropomorphic dexterous hand performing the bolt-turning task in simulation.</p>
+      <h3 id="leap-hand-on-real-hardware">LEAP Hand on real hardware</h3>
+      <picture class="demo">
+        <source media="(prefers-reduced-motion: reduce)" srcset="real-hardware.png">
+        <img alt="LEAP Hand turning the bolt on the real experimental setup" src="leap-hand-bolt-turning.gif" loading="lazy">
+      </picture>
+      <a class="media-link" href="leap-hand-bolt-turning.gif">Open animation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#open"></use></svg></a>
+      <p>The baseline LEAP Hand policy operating on real hardware.</p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <small>© 2026 Ziqi Gao · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></small>
+    <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#top"></use></svg></a>
+  </footer>
+</body>
+</html>

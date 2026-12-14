@@ -1,0 +1,185 @@
+/* Homepage profile and interactive globe */
+.earth-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  grid-template-areas: "profile globe" "bio globe";
+  align-items: center;
+  gap: 2rem 3vw;
+  width: min(92%, 84rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 5vw, 5rem);
+}
+
+.earth-profile {
+  grid-area: profile;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.earth-avatar {
+  position: relative;
+  flex-shrink: 0;
+  width: clamp(6rem, 12vw, 9.5rem);
+}
+
+.earth-bio {
+  grid-area: bio;
+}
+
+.earth-intro {
+  color: #dbe5f3;
+  line-height: 1.7;
+  font-size: clamp(1rem, 1.16vw, 1.1rem);
+}
+
+.earth-intro a {
+  color: #89daff;
+  text-decoration: underline;
+  text-decoration-color: #89daff66;
+  text-underline-offset: .18em;
+}
+
+.earth-intro a:hover,
+.earth figcaption a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.earth {
+  grid-area: globe;
+  width: 100%;
+  justify-self: center;
+}
+
+.earth-disc {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  aspect-ratio: 1;
+  user-select: none;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #2270c04d 75%, transparent);
+}
+
+.earth-disc > * {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.earth canvas {
+  visibility: hidden;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+}
+
+.earth canvas:active {
+  cursor: grabbing;
+}
+
+.earth[data-ready] canvas {
+  visibility: visible;
+}
+
+.earth[data-ready] img,
+.earth:not([data-ready]) .earth-controls,
+.earth button[data-rotating] .play,
+.earth button:not([data-rotating]) .pause {
+  display: none;
+}
+
+.earth figcaption,
+.earth-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  color: #bed0e5;
+  font-size: .875rem;
+}
+
+.earth figcaption a {
+  color: #9daec4;
+  font-size: .8125rem;
+}
+
+.earth figcaption { min-height: 2.5rem; }
+
+.earth-controls::after {
+  content: "";
+  height: .9rem;
+  width: 1px;
+  background: #ffffff40;
+  margin-inline: .25rem;
+}
+
+.earth button {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid #ffffff40;
+  cursor: pointer;
+}
+
+.earth button:hover { background: #ffffff20; }
+.earth :focus-visible { outline: 2px solid #7dd3fc; outline-offset: 3px; }
+
+@media (max-width: 64rem) {
+  .earth-hero {
+    grid-template-areas: "profile globe" "bio bio";
+    max-width: 48rem;
+  }
+  .earth-profile { flex-direction: column; text-align: center; }
+  .earth-avatar { width: 8rem; }
+}
+
+@media (max-width: 42rem) {
+  .earth-hero {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "profile" "globe" "bio";
+    width: 89%;
+    gap: 1.5rem;
+  }
+  .earth { max-width: 21rem; }
+  .earth-profile { flex-direction: row; text-align: left; }
+  .earth-avatar { width: 25%; }
+  .earth-profile a { font-size: .9rem; }
+}
+
+
+.earth-avatar img { width: 100%; border: 2px solid #ffffffb3; border-radius: 50%; }
+.earth-avatar span {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  border-radius: 50%;
+  background: #1e293b;
+  padding: .25rem;
+  font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+  line-height: 1.3;
+}
+
+.earth-profile h1 { font-size: clamp(2.2rem, 5vw, 3rem); }
+.earth-profile .role { font-size: 1.2rem; color: var(--accent); font-weight: 500; margin-top: .5rem; }
+.earth-profile a { color: #e2e8f0; }
+.earth-bio h2 { font-size: 1.5rem; font-weight: 600; }
+.earth-bio h3 { font-size: 1.125rem; }
+.earth-intro p { margin-top: .75rem; }
+.profile-links, .socials { display: flex; align-items: center; flex-wrap: wrap; }
+.profile-links { gap: .875rem 1.25rem; margin-block: 1.5rem; }
+.socials { gap: .5rem; }
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: white;
+  border: 1px solid #ffffff33;
+  border-radius: 50%;
+}
+.socials .icon { font-size: 1.25rem; }
+.socials a:hover { background: #ffffff24; }

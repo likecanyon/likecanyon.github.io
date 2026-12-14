@@ -1,69 +1,21 @@
-# ============================================================================
-# Hugo Site .gitignore
-# ============================================================================
+# Local previews, working files and previous Hugo build artifacts
+/resources/
+/tmp/
+/public/
+/node_modules/
+/.hugo_build.lock
+/hugo_stats.json
+/assets/jsconfig.json
+/pagefind/
+/static/pagefind/
 
-# ============================================================================
-# Hugo Build Artifacts
-# ============================================================================
-
-# Generated site output
-public/
-
-# Hugo resources (processed assets)
-resources/
-
-# Hugo build lock
-.hugo_build.lock
-
-# Hugo stats
-hugo_stats.json
-
-# Auto-generated JS config
-**/assets/jsconfig.json
-
-# ============================================================================
-# Node.js & Package Managers
-# ============================================================================
-
-# Dependencies
-node_modules/
-
-# ============================================================================
-# Environment & Configuration
-# ============================================================================
-
-# Environment variables
+# Local settings and caches
+__pycache__/
 .env
-.env.local
-.env.*.local
-
-# ============================================================================
-# Generated Content
-# ============================================================================
-
-# Pagefind search index
-pagefind/
-static/pagefind/
-
-# ============================================================================
-# Operating System
-# ============================================================================
-
-# macOS
+.env.*
+!.env.example
+*.log
 .DS_Store
-.DS_Store?
-._*
-
-# Windows
 Thumbs.db
 Desktop.ini
-
-# Linux
 *~
-
-# ============================================================================
-# Logs & Temporary Files
-# ============================================================================
-
-*.log
-npm-debug.log*
