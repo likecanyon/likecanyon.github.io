@@ -2,9 +2,9 @@ name: Static website
 
 on:
   push:
-    branches: [hugo]
+    branches: [main]
   pull_request:
-    branches: [hugo, main]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

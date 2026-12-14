@@ -24,4 +24,4 @@ Open [the homepage](http://127.0.0.1:1313/) or [Papers](http://127.0.0.1:1313/#p
 
 ## Publish
 
-GitHub Actions checks links on pull requests and publishes only `site/` on pushes to the existing `hugo` branch. The branch name is retained for deployment continuity. The custom domain stays configured in GitHub Pages. Netlify can serve the same directory.
+GitHub Actions checks links on pull requests to `main` and publishes only `site/` when you push to `main`. The custom domain stays configured in GitHub Pages. Netlify can serve the same directory.
