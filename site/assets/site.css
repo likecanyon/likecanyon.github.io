@@ -139,13 +139,13 @@ footer a { color: inherit; }
   font-size: .96rem;
 }
 .compact { grid-template-columns: 36% minmax(0, 1fr); }
-.paper h2, .paper h3, .project h2, .timeline h2, .patents h2 {
+.paper h2, .paper h3, .project h3, .timeline h2, .patents h2 {
   font-size: clamp(1.15rem, 2.1vw, 1.375rem);
   line-height: 1.35;
   margin: .45rem 0;
 }
 .paper h2 a, .paper h3 a { color: inherit; }
-.paper h2 a:hover, .paper h3 a:hover, .project a:hover h2 { color: var(--accent); }
+.paper h2 a:hover, .paper h3 a:hover, .project a:hover h3 { color: var(--accent); }
 .meta, .period, .patent-meta { font-weight: 600; color: var(--accent); font-size: .925rem; }
 .meta span { margin-inline: .25rem; }
 .authors { color: var(--muted); font-size: .9rem; margin-bottom: .8rem; }
@@ -166,12 +166,35 @@ sup { color: var(--accent); }
 
 /* Projects and detail pages */
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.5rem; }
+.project-grid + .project-grid { margin-top: clamp(3rem, 6vw, 5rem); }
+.project-heading {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.project-heading h2 { font-size: clamp(1.2rem, 3vw, 1.55rem); }
+.project-heading a { font-size: .9rem; padding-block: .35rem; }
+.project-heading .icon { transform: rotate(90deg); }
+.project-grid + .project-grid .project-heading .icon { transform: rotate(-90deg); }
 .project-cover { aspect-ratio: 1.88; max-height: none; }
 .project-cover img { width: 100%; height: 100%; object-fit: contain; }
-.project h2 { margin-top: 1.2rem; }
+.project > a h3 { margin-top: 1.2rem; }
 .project .icon { color: var(--accent); }
 .project a:hover { text-decoration: none; }
 .project p { font-size: .96rem; }
+.earth-project {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 46% minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.25rem);
+}
+.earth-project img { width: 100%; border-radius: .6rem; }
+.earth-project h3 { margin-top: 0; }
+.earth-project .actions { margin-top: 1.25rem; }
 .back { display: inline-block; margin-bottom: 1.75rem; }
 .lead { font-size: 1.125rem; color: var(--text); }
 .detail { max-width: 52rem; margin-inline: auto; overflow-wrap: anywhere; }
@@ -264,7 +287,7 @@ dialog pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 75ch; fo
   .timeline > li::after { top: .45rem; }
 }
 @media (max-width: 47rem) {
-  .paper, .project-grid { grid-template-columns: minmax(0, 1fr); }
+  .paper, .project-grid, .earth-project { grid-template-columns: minmax(0, 1fr); }
   .institution { gap: .8rem; }
   .logo img { width: 3.25rem; height: 3.25rem; }
   .figure img { max-height: 21rem; }
@@ -279,5 +302,6 @@ dialog pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 75ch; fo
   .timeline > li { margin-left: .3rem; }
   .wrap { width: 89%; }
   .actions a { padding-inline: .55rem; }
+  .earth-project .actions a { flex: auto; justify-content: center; }
   nav a { flex-basis: 42%; }
 }

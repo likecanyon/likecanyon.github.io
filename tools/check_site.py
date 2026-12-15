@@ -8,6 +8,8 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1] / "site"
 HOSTS = {"gaozq.tech", "www.gaozq.tech", "likecanyon.github.io"}
+# GitHub Pages serves this URL from a separate repository on the same domain.
+EXTERNAL_PAGES = {"https://gaozq.tech/Realtime_3D_Earth/"}
 CV_PAGES = (
     "/",
     "/projects/leaphandcuberotation/",
@@ -79,7 +81,7 @@ def main():
             target = unquote(url.path) or "/"
             if CV_FILE.search(target):
                 errors.append(f"{where}: CV download")
-            elif url.hostname in HOSTS:
+            elif url.hostname in HOSTS and value not in EXTERNAL_PAGES:
                 if target.endswith("/"):
                     target += "index.html"
                 elif target not in files and target + "/index.html" in pages:

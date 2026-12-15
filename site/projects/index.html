@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071327">
   <title>Projects · Ziqi Gao</title>
-  <meta name="description" content="Research projects in robot learning, manipulation, ultrasound, calibration and teleoperation.">
+  <meta name="description" content="Ziqi Gao’s robotics and interactive graphics projects, from dexterous robot hands to an open-source 3D Earth with real-time sunlight.">
   <meta property="og:title" content="Projects · Ziqi Gao">
   <meta property="og:image" content="https://gaozq.tech/media/ziqi-gao.webp">
   <link rel="icon" href="/media/icon.png">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=projects">
   <link rel="canonical" href="https://gaozq.tech/projects/">
   <script defer src="/assets/site.js"></script>
 </head>
@@ -32,64 +32,88 @@
 
   <main id="main" class="page wrap">
     <div class="section-title" id="section-content-collection"><h1>Projects</h1></div>
-    <div class="project-grid">
+    <section class="project-grid" aria-labelledby="robotics">
+      <div class="project-heading">
+        <h2 id="robotics">Robotics</h2>
+        <a href="#interactive-graphics">Interactive Graphics <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></a>
+      </div>
       <article class="project">
         <a href="/projects/leaphandcuberotation/">
           <div class="project-cover"><img src="/projects/leaphandcuberotation/preview.png" width="520" height="298" loading="lazy" alt="A simulated hand and a physical LEAP Hand rotate a cube."></div>
-          <h2>In-Hand Object Rotation with LEAP Hand <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>In-Hand Object Rotation with LEAP Hand <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>I trained a LEAP Hand to rotate objects in its grasp using proximal policy optimization (PPO). I studied the effects of touch sensing and recurrent networks, then transferred the learned policy to a physical hand.</p>
       </article>
       <article class="project">
         <a href="/projects/dexterous-bolt-turning/">
           <div class="project-cover"><img src="/projects/dexterous-bolt-turning/preview.webp" width="720" height="737" loading="lazy" alt="An anthropomorphic dexterous hand in the simulated bolt-turning task."></div>
-          <h2>Dexterous Bolt-Turning Skill Learning <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>Dexterous Bolt-Turning Skill Learning <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>Learning bolt-turning skills with an anthropomorphic dexterous hand, a thumb-target range curriculum, and a real-hardware LEAP Hand baseline.</p>
       </article>
       <article class="project">
         <a href="/projects/exoskeleton-hand-teleoperation/">
           <div class="project-cover"><img src="/projects/exoskeleton-hand-teleoperation/preview.webp" width="600" height="338" loading="lazy" alt="The exoskeleton interface and dexterous robotic hand."></div>
-          <h2>Exoskeleton-Based Dexterous Hand Teleoperation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>Exoskeleton-Based Dexterous Hand Teleoperation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>Continuous teleoperation of simulated and real dexterous hands using a reproduced DOGlove exoskeleton and joint-feedback mapping.</p>
       </article>
       <article class="project">
         <a href="/projects/ultrasound-end-effector/">
           <div class="project-cover"><img src="/projects/ultrasound-end-effector/preview.webp" width="572" height="229" loading="lazy" alt="The ultrasound robot and the mechanical design of its passive force-limiting end effector."></div>
-          <h2>Passive Force-Limiting End Effector for Robotic Ultrasound <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>Passive Force-Limiting End Effector for Robotic Ultrasound <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>Mechanical design and experimental validation of an ultrasound probe end effector with a passive spring-and-ball force-limiting mechanism.</p>
       </article>
       <article class="project">
         <a href="/projects/teleoperated-robotic-ultrasound/">
           <div class="project-cover"><img src="/projects/teleoperated-robotic-ultrasound/preview.webp" width="688" height="450" loading="lazy" alt="The teleoperated ultrasound setup with a robot arm, haptic interface, and ultrasound imaging system."></div>
-          <h2>Teleoperated Robotic Ultrasound Examination <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>Teleoperated Robotic Ultrasound Examination <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>A master-slave robotic ultrasound system combining six-dimensional pose mapping, compliant contact, probe manipulation, and ultrasound image acquisition.</p>
       </article>
       <article class="project">
         <a href="/projects/pipet/">
           <div class="project-cover"><img src="/projects/pipet/preview.png" width="870" height="498" loading="lazy" alt="A robot arm handles a pipette at a laboratory workstation."></div>
-          <h2>Robot Pipetting <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>Robot Pipetting <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>I designed a pipetting tool for a robotic arm. Vision guides the tool into position, and active compliance controls contact as the robot attaches and removes pipette tips.</p>
       </article>
       <article class="project">
         <a href="/projects/tcp-calibration/">
           <div class="project-cover"><img src="/projects/tcp-calibration/preview.webp" width="326" height="333" loading="lazy" alt="The robot arm and end tool in the TCP calibration experiment."></div>
-          <h2>Robot TCP Calibration via Posture-Sequence Optimization <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>Robot TCP Calibration via Posture-Sequence Optimization <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>Posture-sequence particle swarm optimization for robot TCP calibration, reducing the experimental calibration error norm by 38.66% compared with random sampling.</p>
       </article>
       <article class="project">
         <a href="/projects/telerobot/">
           <div class="project-cover"><img src="/projects/telerobot/preview.png" width="846" height="492" loading="lazy" alt="A desktop controller and a UR5e robot arm at the teleoperation workstation."></div>
-          <h2>Robot Arm Teleoperation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h2>
+          <h3>Robot Arm Teleoperation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>A desktop controller guides the motion of a UR5e robot arm through ROS. The demonstration shows the operator interface and the robot working side by side.</p>
       </article>
-    </div>
+    </section>
+
+    <section class="project-grid" aria-labelledby="interactive-graphics">
+      <div class="project-heading">
+        <h2 id="interactive-graphics">Interactive Graphics</h2>
+        <a href="#robotics">Robotics <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></a>
+      </div>
+      <article class="project earth-project">
+        <a href="https://gaozq.tech/Realtime_3D_Earth/" aria-label="Explore Realtime 3D Earth">
+          <img src="/media/earth/realtime-3d-earth.jpg" width="800" height="450" loading="lazy" alt="City lights appear across East Asia as the Sun sets over Earth.">
+        </a>
+        <div>
+          <h3>Realtime 3D Earth</h3>
+          <p>I turned the globe on my homepage into an open-source WebGL library. It uses NASA Earth Observatory imagery and the current time to show where the Sun is rising and setting.</p>
+          <div class="actions">
+            <a href="https://gaozq.tech/Realtime_3D_Earth/">Live demo <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></a>
+            <a href="https://github.com/likecanyon/Realtime_3D_Earth"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#github"></use></svg> GitHub repository</a>
+          </div>
+        </div>
+      </article>
+    </section>
   </main>
 
   <footer class="wrap">
