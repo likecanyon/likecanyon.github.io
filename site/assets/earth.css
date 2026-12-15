@@ -1,6 +1,10 @@
+/* The homepage content shares one width. The globe spans the viewport. */
+:root { --home-width: min(92%, 84rem); }
+.bar, .wrap { width: var(--home-width); }
+
 /* The globe spans both rows, but only the foreground sets the hero height. */
 .earth-hero {
-  --gutter: max(4%, 50% - 42rem);
+  --gutter: calc((100% - var(--home-width)) / 2);
   --space: clamp(2.5rem, 4.5vw, 4.5rem);
   isolation: isolate;
   display: grid;
@@ -72,9 +76,11 @@
 
 .earth-disc > * {
   position: absolute;
-  top: 45%;
+  top: min(45%, 43svh);
   left: 83%;
-  transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%) scale(var(--earth-scale, 1));
+  /* Zoom around the visible part of the globe, bringing its rim into view. */
+  transform-origin: 38% 50%;
   width: max(60rem, 75vw);
   max-width: none;
   height: auto;
@@ -99,46 +105,41 @@
 
 .earth[data-ready] img,
 .earth:not([data-ready]) .earth-controls,
+.earth:not([data-ready]) .earth-hint,
 .earth button[data-rotating] .play,
 .earth button:not([data-rotating]) .pause {
   display: none;
 }
 
-.earth figcaption,
-.earth-controls {
+/* Keep the controls in the first viewport even when the bio is taller. */
+.earth figcaption {
+  position: absolute;
+  left: 77%;
+  transform: translateX(-50%);
+  top: clamp(1rem, 100svh - 11rem, 100% - var(--space) - 5rem);
+  pointer-events: auto;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: .65rem;
-  color: #e0ecfb;
-  font-size: .875rem;
-}
-
-.earth figcaption a {
+  gap: .25rem .75rem;
+  padding: .5rem .75rem;
+  border: 1px solid var(--edge);
+  border-radius: 1.5rem;
+  background: #051023db;
   color: #bfd0e4;
   font-size: .8125rem;
 }
 
-/* Keep the controls in the first viewport even when the bio is taller. */
-.earth figcaption {
-  position: absolute;
-  right: var(--gutter);
-  top: clamp(1rem, 100svh - 9rem, 100% - var(--space) - 3rem);
-  padding: .25rem 1rem;
-  background: #051023bf;
-  border: 1px solid var(--edge);
-  border-radius: 2rem;
-}
+.earth[data-ready] figcaption { width: min(23rem, 39%); }
+.earth figcaption a { color: inherit; }
+.earth-hint::after { content: "·"; margin-left: .75rem; }
 
-.earth[data-ready] figcaption { padding-left: .25rem; }
-.earth button, .earth figcaption a { pointer-events: auto; }
-
-.earth-controls::after {
-  content: "";
-  height: .9rem;
-  width: 1px;
-  background: #ffffff40;
-  margin-inline: .25rem;
+.earth-controls {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  color: #e0ecfb;
 }
 
 .earth button {
@@ -148,42 +149,107 @@
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 50%;
-  background: #ffffff12;
-  border: 1px solid #ffffff4d;
-  cursor: pointer;
+  font-size: 1.25rem;
 }
 
-.earth button:hover { background: #ffffff2b; }
+.earth .earth-rotation {
+  background: #ffffff12;
+  border: 1px solid #ffffff4d;
+}
+
+.earth .zoom-reset {
+  width: 3.25rem;
+  border-radius: .75rem;
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.earth button:enabled:hover { background: #ffffff24; }
+.earth button:disabled { opacity: .4; cursor: default; }
+
+/* A fine track with a full-height hit area for fingers and the mouse. */
+.earth-zoom {
+  --thumb: 1rem;
+  flex: 1;
+  min-width: 0;
+  height: 2.5rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  appearance: none;
+  background: linear-gradient(to right, var(--accent) var(--fill), #8194b3 var(--fill))
+              center / calc(100% - var(--thumb)) 3px no-repeat;
+  cursor: pointer;
+  touch-action: pan-y pinch-zoom;
+}
+
+.earth-zoom::-webkit-slider-thumb {
+  appearance: none;
+  width: var(--thumb);
+  height: var(--thumb);
+  background: var(--accent);
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 .625rem #7dd3fc70;
+}
+.earth-zoom::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--thumb);
+  height: var(--thumb);
+  background: var(--accent);
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 .625rem #7dd3fc70;
+}
+.earth-zoom:is(:hover, :focus-visible) { --thumb: 1.125rem; }
+.earth-zoom:focus-visible { outline-offset: 0; border-radius: .5rem; }
+@media (forced-colors: active) {
+  .earth-zoom { appearance: auto; }
+}
+
 .earth:has(canvas:focus-visible) figcaption { outline: 2px solid var(--accent); outline-offset: 4px; }
 .earth:has(canvas:focus-visible) canvas { outline: none; }
 
 /* Keep an exposed, draggable arc beside the profile on small screens. */
 @media (max-width: 52rem) {
-  .earth-hero { --gutter: 5.5%; }
+  :root { --home-width: 89%; }
   .earth { grid-row: 1; }
   .earth-disc {
     mask-image:
       linear-gradient(to right, transparent 20%, #0003 59%, black 87%),
       linear-gradient(to bottom, black 48%, #0009 70%, transparent 98%);
   }
-  .earth-disc > * { left: 91%; width: max(32rem, 92vw); }
+  .earth-disc > * { top: 45%; left: 91%; width: max(32rem, 92vw); transform-origin: 25% 50%; }
   .earth-profile {
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
     min-height: clamp(15.5rem, 35vw, 19rem);
-    margin-block: 2rem 4.5rem;
+    margin-block: 2rem 6.75rem;
   }
   .earth-avatar { width: clamp(6rem, 17vw, 8rem); }
-  .earth figcaption { top: auto; bottom: .625rem; }
-  .earth-bio { width: 89%; margin-top: 1.5rem; }
+  .earth figcaption {
+    inset: auto var(--gutter) .625rem auto;
+    transform: none;
+  }
+  .earth[data-ready] figcaption { width: min(22rem, 100% - 1.5rem); }
+  .earth-bio { width: var(--home-width); margin-top: 1.5rem; }
 }
 
 @media (max-width: 36rem) {
   .earth-profile a { font-size: .9rem; }
-  .earth figcaption { inset-inline: .5rem; width: fit-content; margin-inline: auto; }
-  .earth figcaption, .earth-controls { gap: .45rem; font-size: .8125rem; }
-  .earth-controls::after { margin: 0; }
+  .earth figcaption {
+    inset-inline: 0;
+    width: fit-content;
+    margin-inline: auto;
+    padding-inline: .5rem;
+  }
+}
+
+@media (max-width: 22rem) {
+  .earth figcaption { font-size: .75rem; column-gap: .375rem; }
+  .earth-hint::after { margin-left: .375rem; }
 }
 
 .earth-avatar img { width: 100%; border: 2px solid #ffffffb3; border-radius: 50%; }

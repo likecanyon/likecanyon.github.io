@@ -11,8 +11,8 @@
   <link rel="icon" href="/media/icon.png">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="canonical" href="https://gaozq.tech/">
-  <link rel="stylesheet" href="/assets/earth.css">
-  <script defer src="/assets/earth.js"></script>
+  <link rel="stylesheet" href="/assets/earth.css?v=3">
+  <script defer src="/assets/earth.js?v=2"></script>
   <script defer src="/assets/site.js"></script>
 </head>
 <body id="top">
@@ -58,14 +58,20 @@
         </div>
         <figcaption>
           <span class="earth-controls">
-            <button type="button" aria-label="Pause rotation">
+            <button class="earth-rotation" type="button" aria-label="Pause rotation">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path class="pause" d="M3 2h3v12H3zm7 0h3v12h-3z"/>
                 <path class="play" d="M4 2l10 6-10 6z"/>
               </svg>
             </button>
-            Drag to rotate
+            <button class="zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+            <input class="earth-zoom" type="range" min="40" max="160" value="100"
+                   aria-label="Earth zoom" title="Earth zoom">
+            <button class="zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+            <button class="zoom-reset" type="button" aria-label="Reset Earth zoom to 100%"
+                    title="Reset zoom to 100%">100%</button>
           </span>
+          <span class="earth-hint">Drag the Earth to rotate</span>
           <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/"
              target="_blank" rel="noopener">Imagery by NASA</a>
         </figcaption>

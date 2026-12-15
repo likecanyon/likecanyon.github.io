@@ -105,7 +105,11 @@ async function renderer(canvas) {
 
 async function mountEarth(figure) {
   const canvas = figure.querySelector("canvas");
-  const toggle = figure.querySelector("button");
+  const toggle = figure.querySelector(".earth-rotation");
+  const zoom = figure.querySelector(".earth-zoom");
+  const zoomOut = figure.querySelector(".zoom-out");
+  const zoomIn = figure.querySelector(".zoom-in");
+  const zoomReset = figure.querySelector(".zoom-reset");
   const draw = await renderer(canvas);
   if (!draw) return;
 
@@ -153,6 +157,23 @@ async function mountEarth(figure) {
   toggle.addEventListener("click", () => setRotation(!rotating));
   motion.addEventListener("change", () => setRotation(!motion.matches));
 
+  // Scale the displayed globe without reallocating the WebGL buffer on every input.
+  function updateZoom() {
+    const value = zoom.valueAsNumber;
+    const fraction = (value - zoom.min) / (zoom.max - zoom.min);
+    figure.style.setProperty("--earth-scale", value / 100);
+    zoom.style.setProperty("--fill", `${fraction * 100}%`);
+    zoom.setAttribute("aria-valuetext", `${value}%`);
+    zoomReset.textContent = `${value}%`;
+    zoomOut.disabled = fraction === 0;
+    zoomIn.disabled = fraction === 1;
+  }
+  zoom.addEventListener("input", updateZoom);
+  zoomOut.addEventListener("click", () => { zoom.stepDown(10); updateZoom(); });
+  zoomIn.addEventListener("click", () => { zoom.stepUp(10); updateZoom(); });
+  zoomReset.addEventListener("click", () => { zoom.value = zoom.defaultValue; updateZoom(); });
+  updateZoom();
+
   canvas.addEventListener("pointerdown", event => {
     if (!event.isPrimary || event.button !== 0 || drag) return;
     canvas.setPointerCapture(event.pointerId);
@@ -162,7 +183,7 @@ async function mountEarth(figure) {
   });
   canvas.addEventListener("pointermove", event => {
     if (event.pointerId !== drag?.pointerId) return;
-    const scale = Math.PI / canvas.clientWidth;
+    const scale = Math.PI / canvas.getBoundingClientRect().width;
     const dx = (drag.clientX - event.clientX) * scale;
     lon += dx;
     lat = clamp(lat + (event.clientY - drag.clientY) * scale, Math.PI / 2);
