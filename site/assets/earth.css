@@ -78,7 +78,8 @@
   position: absolute;
   top: min(45%, 43svh);
   left: 83%;
-  transform: translate(-50%, -50%) scale(var(--earth-scale, 1));
+  /* At 100% both the poster and live globe use half the canvas diameter. */
+  transform: translate(-50%, -50%) scale(calc(var(--earth-scale, 1) / 2));
   /* Zoom around the visible part of the globe, bringing its rim into view. */
   transform-origin: 38% 50%;
   width: max(60rem, 75vw);
