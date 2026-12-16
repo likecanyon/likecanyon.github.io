@@ -9,7 +9,7 @@
   <meta property="og:title" content="Projects · Ziqi Gao">
   <meta property="og:image" content="https://gaozq.tech/media/ziqi-gao.webp">
   <link rel="icon" href="/media/icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=projects">
+  <link rel="stylesheet" href="/assets/site.css?v=project-media">
   <link rel="canonical" href="https://gaozq.tech/projects/">
   <script defer src="/assets/site.js"></script>
 </head>
@@ -39,14 +39,20 @@
       </div>
       <article class="project">
         <a href="/projects/leaphandcuberotation/">
-          <div class="project-cover"><img src="/projects/leaphandcuberotation/preview.png" width="520" height="298" loading="lazy" alt="A simulated hand and a physical LEAP Hand rotate a cube."></div>
+          <picture class="project-cover">
+            <source media="(prefers-reduced-motion: reduce)" srcset="/projects/leaphandcuberotation/preview.png">
+            <img src="/projects/leaphandcuberotation/featured.gif" width="520" height="298" loading="lazy" decoding="async" alt="A simulated hand and a physical LEAP Hand rotate a cube.">
+          </picture>
           <h3>In-Hand Object Rotation with LEAP Hand <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>I trained a LEAP Hand to rotate objects in its grasp using proximal policy optimization (PPO). I studied the effects of touch sensing and recurrent networks, then transferred the learned policy to a physical hand.</p>
       </article>
       <article class="project">
         <a href="/projects/dexterous-bolt-turning/">
-          <div class="project-cover"><img src="/projects/dexterous-bolt-turning/preview.webp" width="720" height="737" loading="lazy" alt="An anthropomorphic dexterous hand in the simulated bolt-turning task."></div>
+          <picture class="project-cover">
+            <source media="(prefers-reduced-motion: reduce)" srcset="/projects/dexterous-bolt-turning/real-hardware.png">
+            <img src="/projects/dexterous-bolt-turning/leap-hand-bolt-turning.gif" width="1280" height="720" loading="lazy" decoding="async" alt="A physical LEAP Hand turns a bolt on the test rig.">
+          </picture>
           <h3>Dexterous Bolt-Turning Skill Learning <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>Learning bolt-turning skills with an anthropomorphic dexterous hand, a thumb-target range curriculum, and a real-hardware LEAP Hand baseline.</p>
@@ -74,7 +80,10 @@
       </article>
       <article class="project">
         <a href="/projects/pipet/">
-          <div class="project-cover"><img src="/projects/pipet/preview.png" width="870" height="498" loading="lazy" alt="A robot arm handles a pipette at a laboratory workstation."></div>
+          <picture class="project-cover">
+            <source media="(prefers-reduced-motion: reduce)" srcset="/projects/pipet/preview.png">
+            <img src="/projects/pipet/featured.gif" width="870" height="498" loading="lazy" decoding="async" alt="A robot arm handles a pipette at a laboratory workstation.">
+          </picture>
           <h3>Robot Pipetting <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>I designed a pipetting tool for a robotic arm. Vision guides the tool into position, and active compliance controls contact as the robot attaches and removes pipette tips.</p>
@@ -88,7 +97,10 @@
       </article>
       <article class="project">
         <a href="/projects/telerobot/">
-          <div class="project-cover"><img src="/projects/telerobot/preview.png" width="846" height="492" loading="lazy" alt="A desktop controller and a UR5e robot arm at the teleoperation workstation."></div>
+          <picture class="project-cover">
+            <source media="(prefers-reduced-motion: reduce)" srcset="/projects/telerobot/preview.png">
+            <img src="/projects/telerobot/featured.gif" width="846" height="492" loading="lazy" decoding="async" alt="An operator moves a UR5e robot arm with a desktop controller.">
+          </picture>
           <h3>Robot Arm Teleoperation <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
         </a>
         <p>A desktop controller guides the motion of a UR5e robot arm through ROS. The demonstration shows the operator interface and the robot working side by side.</p>
@@ -102,14 +114,20 @@
       </div>
       <article class="project earth-project">
         <a href="https://gaozq.tech/Realtime_3D_Earth/" aria-label="Explore Realtime 3D Earth">
-          <img src="/media/earth/realtime-3d-earth.jpg" width="800" height="450" loading="lazy" alt="City lights appear across East Asia as the Sun sets over Earth.">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="/media/earth/realtime-3d-earth.jpg">
+            <img src="/media/earth/wallpaper-sunlight.webp" width="960" height="540" loading="lazy" decoding="async" alt="Sunlight moves across Earth, revealing city lights on the night side.">
+          </picture>
         </a>
         <div>
-          <h3>Realtime 3D Earth</h3>
-          <p>I turned the globe on my homepage into an open-source WebGL library. It uses NASA Earth Observatory imagery and the current time to show where the Sun is rising and setting.</p>
+          <a href="https://gaozq.tech/Realtime_3D_Earth/">
+            <h3>Realtime 3D Earth <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></h3>
+          </a>
+          <p>Watch city lights appear at dusk as sunlight moves across Earth in real time. This open-source WebGL2 globe layers clouds and atmospheric glow over NASA imagery. Choose a view by latitude and longitude or adjust the rotation speed. Embed it on your site with dependency-free JavaScript or run it on your Windows desktop with Lively Wallpaper.</p>
           <div class="actions">
-            <a href="https://gaozq.tech/Realtime_3D_Earth/">Live demo <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"></use></svg></a>
-            <a href="https://github.com/likecanyon/Realtime_3D_Earth"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#github"></use></svg> GitHub repository</a>
+            <a href="https://gaozq.tech/Realtime_3D_Earth/">Live Demo <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#open"></use></svg></a>
+            <a href="https://github.com/likecanyon/Realtime_3D_Earth"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#github"></use></svg> GitHub</a>
+            <a href="https://gaozq.tech/Realtime_3D_Earth/downloads/Realtime-3D-Earth-Lively.zip" download><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg> Download Wallpaper</a>
           </div>
         </div>
       </article>

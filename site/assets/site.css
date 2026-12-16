@@ -179,7 +179,7 @@ sup { color: var(--accent); }
 .project-heading a { font-size: .9rem; padding-block: .35rem; }
 .project-heading .icon { transform: rotate(90deg); }
 .project-grid + .project-grid .project-heading .icon { transform: rotate(-90deg); }
-.project-cover { aspect-ratio: 1.88; max-height: none; }
+.project-cover { display: block; aspect-ratio: 16 / 9; max-height: none; }
 .project-cover img { width: 100%; height: 100%; object-fit: contain; }
 .project > a h3 { margin-top: 1.2rem; }
 .project .icon { color: var(--accent); }
@@ -195,6 +195,7 @@ sup { color: var(--accent); }
 .earth-project img { width: 100%; border-radius: .6rem; }
 .earth-project h3 { margin-top: 0; }
 .earth-project .actions { margin-top: 1.25rem; }
+.earth-project .actions a { flex: auto; }
 .back { display: inline-block; margin-bottom: 1.75rem; }
 .lead { font-size: 1.125rem; color: var(--text); }
 .detail { max-width: 52rem; margin-inline: auto; overflow-wrap: anywhere; }
@@ -302,6 +303,5 @@ dialog pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 75ch; fo
   .timeline > li { margin-left: .3rem; }
   .wrap { width: 89%; }
   .actions a { padding-inline: .55rem; }
-  .earth-project .actions a { flex: auto; justify-content: center; }
   nav a { flex-basis: 42%; }
 }

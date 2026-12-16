@@ -8,8 +8,11 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1] / "site"
 HOSTS = {"gaozq.tech", "www.gaozq.tech", "likecanyon.github.io"}
-# GitHub Pages serves this URL from a separate repository on the same domain.
-EXTERNAL_PAGES = {"https://gaozq.tech/Realtime_3D_Earth/"}
+# GitHub Pages serves these URLs from a separate repository on the same domain.
+EXTERNAL_PAGES = {
+    "https://gaozq.tech/Realtime_3D_Earth/",
+    "https://gaozq.tech/Realtime_3D_Earth/downloads/Realtime-3D-Earth-Lively.zip",
+}
 CV_PAGES = (
     "/",
     "/projects/leaphandcuberotation/",
